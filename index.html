@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-200 font-sans leading-normal tracking-normal">
+
+    <header class="bg-gray-900 shadow-xl py-24 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+            
+            <div class="md:w-3/5 text-center md:text-left">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white mb-4">Hi, I'm <span class="text-blue-500">Ravi Mishra</span></h1>
+                <h2 class="text-2xl md:text-3xl text-blue-400 font-bold mb-6">Full-Stack Developer & AI Enthusiast</h2>
+                <p class="text-gray-300 text-lg md:text-xl mb-10 leading-relaxed">
+                    I build dynamic web applications and explore computer vision solutions to solve real-world problems. Passionate about writing clean code and learning new technologies.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white text-center font-bold py-3 px-8 rounded-full text-lg transition duration-300 shadow-lg">View My Work</a>
+                   <a href="resume.pdf" download="Ravi_Mishra_Resume.pdf" target="_blank" class="border-2 border-gray-600 hover:border-blue-500 hover:text-blue-400 text-gray-300 text-center font-bold py-3 px-8 rounded-full text-lg transition duration-300">Download Resume</a>
+                </div>
+            </div>
+
+            <div class="md:w-2/5 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full p-1 bg-gradient-to-tr from-blue-600 to-purple-600 shadow-[0_0_40px_rgba(37,99,235,0.3)] group cursor-pointer">
+                    <img src="profile.jpg" alt="My Profile" class="object-cover object-top w-full h-full rounded-full border-4 border-gray-900 transform transition duration-500 group-hover:scale-[1.02]">
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="about" class="py-20 px-4 md:px-20 max-w-5xl mx-auto border-b border-gray-800">
+        <h3 class="text-4xl font-bold text-white text-center mb-10 border-b-2 border-blue-500 inline-block pb-3">About Me</h3>
+        <p class="text-xl text-gray-300 text-center leading-relaxed">
+            I am a dedicated software developer with a strong foundation in both modern web technologies and Python-based data processing. My journey involves balancing rigorous analytical problem-solving with building practical, user-centric applications. Whether it's designing a seamless backend architecture or implementing real-time computer vision models, I love tackling complex technical challenges.
+        </p>
+    </section>
+
+    <section id="skills" class="bg-gray-900 py-20 px-4 md:px-20 border-b border-gray-800">
+        <div class="max-w-5xl mx-auto">
+            <h3 class="text-4xl font-bold text-white text-center mb-12 border-b-2 border-blue-500 inline-block pb-3">My Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                <div class="p-8 bg-gray-950 rounded-2xl shadow-inner border border-gray-800 transition hover:border-blue-700 hover:shadow-xl">
+                    <h4 class="font-bold text-2xl mb-4 text-blue-400">Web Development</h4>
+                    <p class="text-gray-300 text-lg">HTML5, CSS3, JavaScript, React.js, Node.js, Databases</p>
+                </div>
+                <div class="p-8 bg-gray-950 rounded-2xl shadow-inner border border-gray-800 transition hover:border-blue-700 hover:shadow-xl">
+                    <h4 class="font-bold text-2xl mb-4 text-blue-400">AI & Data Science</h4>
+                    <p class="text-gray-300 text-lg">Python, OpenCV, Jupyter Notebooks, Real-time Processing</p>
+                </div>
+                <div class="p-8 bg-gray-950 rounded-2xl shadow-inner border border-gray-800 transition hover:border-blue-700 hover:shadow-xl">
+                    <h4 class="font-bold text-2xl mb-4 text-blue-400">Tools</h4>
+                    <p class="text-gray-300 text-lg">Git, GitHub, VS Code, Technical Troubleshooting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-4 md:px-20 max-w-5xl mx-auto">
+        <h3 class="text-4xl font-bold text-white text-center mb-12 border-b-2 border-blue-500 inline-block pb-3">Featured Projects</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            
+            <div class="bg-gray-900 rounded-2xl shadow-lg border border-gray-800 overflow-hidden transition hover:border-gray-700 hover:shadow-[0_0_15px_rgba(59,130,246,0.2)] flex flex-col">
+                <div class="p-8 flex-1">
+                    <h4 class="font-extrabold text-2xl mb-3 text-white">Real-Time Object Counting</h4>
+                    <p class="text-sm text-blue-400 font-semibold mb-4">Tech Stack: Python, OpenCV</p>
+                    <p class="text-gray-300 text-base mb-6 leading-relaxed">Developed a robust computer vision application that accurately detects, tracks, and counts objects in real-time video streams. Implemented efficient frame processing techniques.</p>
+                </div>
+                <div class="px-8 pb-8 mt-auto">
+                    <a href="#" class="text-blue-400 hover:text-white hover:underline font-semibold transition">View Live Demo →</a>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg border border-gray-800 overflow-hidden transition hover:border-gray-700 hover:shadow-[0_0_15px_rgba(59,130,246,0.2)] flex flex-col">
+                <div class="p-8 flex-1">
+                    <h4 class="font-extrabold text-2xl mb-3 text-white">Vacation Booking Platform(Like Airbnb)</h4>
+                    <p class="text-sm text-blue-400 font-semibold mb-4">Tech Stack: React, Node.js, MongoDB</p>
+                    <p class="text-gray-300 text-base mb-6 leading-relaxed">Designed and developed a fully responsive web application featuring dynamic user interfaces and a secure backend. Handled database design, API integration, and frontend styling.</p>
+                </div>
+                <div class="px-8 pb-8 mt-auto">
+                    <a href="#" class="text-blue-400 hover:text-white hover:underline font-semibold transition">View Live Demo →</a>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg border border-gray-800 overflow-hidden transition hover:border-gray-700 hover:shadow-[0_0_15px_rgba(59,130,246,0.2)] flex flex-col">
+                <div class="p-8 flex-1">
+                    <h4 class="font-extrabold text-2xl mb-3 text-white">Live Weather Detection</h4>
+                    <p class="text-sm text-blue-400 font-semibold mb-4">Tech Stack: JavaScript, REST API, HTML/CSS</p>
+                    <p class="text-gray-300 text-base mb-6 leading-relaxed">Built a dynamic application that fetches and displays real-time weather data. Integrated external APIs to show live temperature, humidity, and atmospheric conditions based on user search.</p>
+                </div>
+                <div class="px-8 pb-8 mt-auto">
+                    <a href="#" class="text-blue-400 hover:text-white hover:underline font-semibold transition">View Live Demo →</a>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg border border-gray-800 overflow-hidden transition hover:border-gray-700 hover:shadow-[0_0_15px_rgba(59,130,246,0.2)] flex flex-col relative">
+                <div class="absolute top-4 right-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">UI/UX Highlight</div>
+                
+                <div class="p-8 flex-1 mt-4">
+                    <h4 class="font-extrabold text-2xl mb-3 text-white">Music Player (Spotify Clone)</h4>
+                    <p class="text-sm text-blue-400 font-semibold mb-4">Tech Stack: HTML, CSS, JavaScript</p>
+                    <p class="text-gray-300 text-base mb-6 leading-relaxed">Engineered a fully functional music streaming interface inspired by Spotify. Implemented custom audio playback controls, interactive playlist rendering, and seamless state management.</p>
+                </div>
+                <div class="px-8 pb-8 mt-auto flex justify-between items-center">
+                    <a href="#" class="text-blue-400 hover:text-white hover:underline font-semibold transition">View Live Demo →</a>
+                   
+                </div>
+            </div>
+
+        </div>
+
+
+    </section>
+    <footer id="contact" class="bg-gradient-to-b from-gray-900 to-indigo-950 border-t border-gray-800 text-gray-300 py-16 text-center shadow-inner mt-12">
+        <h3 class="text-4xl font-bold mb-5 text-white">Let's Connect</h3>
+        <p class="text-xl mb-10 max-w-xl mx-auto text-indigo-200">Looking for exciting fresher opportunities in development and tech roles.</p>
+        
+        <div class="flex flex-wrap justify-center gap-6 text-lg font-medium">
+            <a href="mishraji88085@gmail.com" class="px-8 py-3 rounded-full border border-indigo-500/40 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500 hover:text-white transition duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]">Email Me</a>
+            
+            <a href="#" class="px-8 py-3 rounded-full border border-indigo-500/40 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500 hover:text-white transition duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]">LinkedIn</a>
+            
+            <a href="#" class="px-8 py-3 rounded-full border border-indigo-500/40 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500 hover:text-white transition duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]">GitHub</a>
+        </div>
+        
+        <p class="mt-16 text-sm text-gray-500">© 2026 Ravi Mishra. Built with clean code.</p>
+    </footer>
+
+</body>
+</html>
